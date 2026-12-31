@@ -31,6 +31,7 @@ function App() {
   let [detailed, setDetailed] = useState(0)
 
   return (
+    let navigate = useNavigate();
     <div className="App">
 
       <Navbar bg="light" expand="lg">
